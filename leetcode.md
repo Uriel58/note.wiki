@@ -1,2 +1,0 @@
-[2864. Maximum Odd Binary Number](https://github.com/Uriel58/note/wiki/2864.-Maximum-Odd-Binary-Number)
-
